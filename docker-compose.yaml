@@ -19,7 +19,7 @@ services:
 
   redis:
     container_name: django_dh_map_redis
-    image: redis:8.6-alpine
+    image: redis:8.12-alpine
     command: redis-server --save 60 1 --loglevel warning
     volumes:
       - .data/redis:/data

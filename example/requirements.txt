@@ -1,40 +1,40 @@
 # Django
-Django==6.0.8
+Django==6.1.4
 django-polymorphic==4.11.7
 # django-nested-admin==4.1.6
 django-nested-admin @ git+https://github.com/djmaze/django-nested-admin@fix/django-polymorphic-4.6-compatibility-improved
 django-jsonform==2.23.2
-django-admin-interface==0.32.0
-django-solo==2.5.1
+django-admin-interface==0.33.4
+django-solo==2.8.0
 django-tinymce==5.0.0
-django-imagekit==6.1.0
+django-imagekit==6.1.1
 django-ffield==0.0.9
 python-magic==0.4.27 # required by django-ffield
-django-async-upload-kg==4.0.5
-django-js-asset==4.0.2
-djangorestframework==3.17.2
-djangorestframework-gis==1.2.1
-django-admin-sortable2==2.3.1
+django-async-upload-kg==4.0.6
+django-js-asset==5.0.0
+djangorestframework==3.18.3
+djangorestframework-gis==1.3.0
+django-admin-sortable2==2.4
 
 # Django other
-django-health-check==4.5.1
+django-health-check==4.11.4
 django-cleanup==9.0.0
 django-cache-cleaner==0.3.0
 
 # Environment variables
 django-environ==0.14.0
-python-dotenv==1.2.3
+python-dotenv==1.2.4
 
 # server
-gunicorn==26.2.0
+gunicorn==27.0.1
 
 # jobs: rq for processing
-django-rq==4.1.1
-redis==8.1.0
+django-rq==4.3.0
+redis==8.2.1
 
 # post processing jobs
-pillow==12.3.0
-numpy==2.5.2
+pillow==13.0.0
+numpy==2.5.5
 py360convert==1.0.4
 natsort==8.4.0
 
@@ -42,4 +42,4 @@ natsort==8.4.0
 psycopg[binary]
 
 # project specific
-django-vite==3.1.0 #for front-end app
+django-vite==3.2.0 #for front-end app
