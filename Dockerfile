@@ -19,7 +19,7 @@ RUN yarn --production \
     && yarn cache clean
 
 # Django app
-FROM python:3.14-alpine AS example
+FROM python:3.15-alpine AS example
 EXPOSE 80
 WORKDIR /app
 
